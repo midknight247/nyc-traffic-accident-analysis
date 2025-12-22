@@ -1,2 +1,11 @@
-data/US_Accidents_March23.csv/
-data/*.zip
+# Ignore virtual environments
+venv/
+
+# Ignore datasets
+*.csv
+*.zip
+
+# Ignore git internal junk
+FETCH_HEAD
+dir
+git
